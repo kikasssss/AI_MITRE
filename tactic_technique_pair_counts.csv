@@ -1,0 +1,10 @@
+label_tactic,label_technique,count
+none,none,47906
+Credential Access,T1110,43494
+Reconnaissance,T1595,2909
+Defense Evasion,T1078,326
+Privilege Escalation,Duplicate,326
+Persistence,Duplicate,326
+Initial Access,Duplicate,318
+Initial Access,T1190,243
+Exfiltration,T1048,23
